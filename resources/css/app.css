@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the dashboard */
+@layer components {
+  .dashboard-card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100 p-4;
+  }
+
+  .stat-number {
+    @apply text-3xl font-semibold;
+  }
+
+  .stat-label {
+    @apply text-gray-500 text-sm;
+  }
+
+  .progress-ring {
+    @apply relative inline-flex items-center justify-center;
+  }
+
+  .chat-message {
+    @apply rounded-lg px-3 py-2 text-sm;
+  }
+
+  .chat-message-left {
+    @apply bg-gray-100 text-gray-800;
+  }
+
+  .chat-message-right {
+    @apply bg-blue-600 text-white;
+  }
+}
+
+/* Custom Scrollbar Styles */
+#layout-menu::-webkit-scrollbar {
+  width: 8px;
+}
+
+#layout-menu::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+#layout-menu::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+#layout-menu::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* For Firefox */
+#layout-menu {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f1f5f9;
+}

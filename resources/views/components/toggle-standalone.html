@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toggle Switch Examples</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100">
+    <div class="container mx-auto p-8">
+      <h1 class="text-3xl font-bold mb-8 text-gray-800">Toggle Switch Examples</h1>
+
+      <div class="space-y-8">
+        <!-- Basic Toggle -->
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h2 class="text-xl font-semibold mb-4">Basic Toggle Switch</h2>
+          <label class="inline-flex items-center cursor-pointer select-none">
+            <input type="checkbox" class="sr-only peer" checked />
+            <span
+              class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500">
+              <span
+                class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+            </span>
+            <span class="ml-3 text-sm font-medium text-gray-700">Enable notifications</span>
+          </label>
+        </div>
+
+        <!-- Different Sizes -->
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h2 class="text-xl font-semibold mb-4">Different Sizes</h2>
+          <div class="space-y-4">
+            <!-- Small -->
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" class="sr-only peer" />
+              <span
+                class="relative w-8 h-4 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-3 h-3 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-4"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Small</span>
+            </label>
+
+            <!-- Medium -->
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" class="sr-only peer" checked />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Medium (default)</span>
+            </label>
+
+            <!-- Large -->
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" class="sr-only peer" />
+              <span
+                class="relative w-16 h-8 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-7 h-7 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-8"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Large</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Different Colors -->
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h2 class="text-xl font-semibold mb-4">Different Colors</h2>
+          <div class="space-y-4">
+            <!-- Green -->
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" class="sr-only peer" checked />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Green (default)</span>
+            </label>
+
+            <!-- Blue -->
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" class="sr-only peer" checked />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-blue-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Blue</span>
+            </label>
+
+            <!-- Red -->
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" class="sr-only peer" checked />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-red-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Red</span>
+            </label>
+
+            <!-- Purple -->
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" class="sr-only peer" checked />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-purple-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Purple</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Disabled State -->
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h2 class="text-xl font-semibold mb-4">Disabled State</h2>
+          <div class="space-y-4">
+            <label class="inline-flex items-center cursor-pointer select-none opacity-50 cursor-not-allowed">
+              <input type="checkbox" class="sr-only peer" disabled />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500 cursor-not-allowed">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Disabled (off)</span>
+            </label>
+
+            <label class="inline-flex items-center cursor-pointer select-none opacity-50 cursor-not-allowed">
+              <input type="checkbox" class="sr-only peer" checked disabled />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500 cursor-not-allowed">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Disabled (on)</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Form Example -->
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h2 class="text-xl font-semibold mb-4">Form Example</h2>
+          <form class="space-y-4">
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" name="email_notifications" class="sr-only peer" checked />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Email Notifications</span>
+            </label>
+
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" name="sms_notifications" class="sr-only peer" />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">SMS Notifications</span>
+            </label>
+
+            <label class="inline-flex items-center cursor-pointer select-none">
+              <input type="checkbox" name="push_notifications" class="sr-only peer" checked />
+              <span
+                class="relative w-12 h-6 bg-gray-300 rounded-full transition-colors duration-200 ease-in-out peer-checked:bg-green-500">
+                <span
+                  class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform duration-200 ease-in-out peer-checked:translate-x-6"></span>
+              </span>
+              <span class="ml-3 text-sm font-medium text-gray-700">Push Notifications</span>
+            </label>
+
+            <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">
+              Save Settings
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
